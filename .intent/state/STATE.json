@@ -1,7 +1,7 @@
 {
   "$schema": "meta-intent/0.2/state",
   "id": "dsh-warm-minimal",
-  "revision": "0.2.0-draft.10",
+  "revision": "0.2.0-draft.12",
   "status": "draft",
   "document": "STATE.md",
   "logs": [
@@ -23,7 +23,8 @@
     "../logs/2026-09-01-harness-alpha2-recomposition.md",
     "../logs/2026-09-01-alpha2-persona-placement-api.md",
     "../logs/2026-09-06-maintenance-map.md",
-    "../logs/2026-09-07-private-workspace.md"
+    "../logs/2026-09-07-private-workspace.md",
+    "../logs/2026-09-20-current-composition-retirement.md"
   ],
   "protocol": {
     "id": "meta-intent",
@@ -46,7 +47,7 @@
       "kind": "git-repository",
       "uri": "https://github.com/deepseek-ai/deepseek-harness.git",
       "revision": "0a53fb55bea101816fa226bb964ae2bed71c343b",
-      "scope": "pending-alpha.2-realization-target"
+      "scope": "historical-alpha.2-realization-target"
     },
     {
       "id": "evidence.deepseek-harness-local-realization",

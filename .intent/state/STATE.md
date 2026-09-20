@@ -1,6 +1,12 @@
 # DSH warm-minimal
 
-Status: draft configurable coordinator/worker intent. No accepted realization lock is selected.
+Status: inactive historical product map. `warm-minimal` is excluded from the current Harness composition, and no accepted realization lock is selected.
+
+## Current decision
+
+Do not migrate, install or add Host seams for this package in the current composition. Its remaining practical effect had narrowed to different prompt material for the main Agent and delegated Agents, which the user identified as a departure from the repository's original purpose. That prompt difference alone does not justify retaining the plugin.
+
+The sections below preserve the previously developed product intent and operational evidence. They are not current implementation requirements. Reconsidering this package requires a new user decision about the original product purpose rather than preserving the latest realization.
 
 ## Intent
 
@@ -59,7 +65,7 @@ The official Plugins settings page is the preferred configuration surface. A pac
 | Host patch and preset lifecycle | Root `patches/deepseek-harness.patch`, `scripts/setup.sh`, `scripts/uninstall.sh` |
 | Maintenance commands | Root `scripts/workspace.mjs`; PowerShell wrappers invoke the same entry |
 
-Installation and removal require Harness HEAD exactly `0a53fb55bea101816fa226bb964ae2bed71c343b` (`dsh-v0.1.2-alpha.2`). Current Harness HEAD installation is unsupported. The patch owns prompt/tool provenance and admission plus associated declarations, catalogs, lockfile and documentation. Review the full patch before applying or reversing it. Nearby `@meta-intent` comments identify maintained code; there is no separate installation receipt. Both lifecycle commands require the complete patch to match either its absent or exact applied state, and refuse drift.
+The retained setup and removal implementation accepts only Harness HEAD `0a53fb55bea101816fa226bb964ae2bed71c343b` (`dsh-v0.1.2-alpha.2`). That revision guard limits this historical installer, not the desired effects or future targets. The retained patch owns prompt/tool provenance and admission plus associated declarations, catalogs, lockfile and documentation. Review it as alpha.2 realization evidence; do not bypass its guard or apply it to a changed Host. Nearby `@meta-intent` comments identify maintained code; there is no separate installation receipt. Both retained lifecycle commands require the complete patch to match either its absent or exact applied state, and refuse drift.
 
 The installed preset is `$DSH_HOME/.agent-presets/warm-minimal`, copied from the actual package with marker `dsh-warm-minimal@0.2.0`. Setup automatically upgrades only the exact owned 0.1 preset bytes. `DSH_WARM_ADOPT_PRESET=1` and `DSH_WARM_REPLACE_DRIFTED_PRESET=1` permit reviewed ownership/content replacement; unknown owners still fail. Removal requires an exact current owned preset. Settings, sessions and unrelated presets remain outside removal ownership.
 
@@ -94,7 +100,7 @@ Use an isolated candidate and a private Home with the intended deployment's pack
 
 After a profile transaction, inspect the profile manifest, lockfile, resolved `node_modules/dsh-warm-minimal`, Bundle membership and composed configuration using the selected checkout CLI. Require the actual package directory and exactly one Host row when installed, and their absence when removed. Compare copied preset contents. Preserve unrelated overrides, settings and sessions. Activation requires its own authorization; cold-load the Plugins editor after activation and require one client boot entry. Startup and build evidence do not establish WARM-001–014 acceptance: validate actual bootstrap/parent/child request headers, bootstrap-off and failure restoration, per-schema assignments, saved settings, persistence/resume and actual delegation.
 
-For a newer Harness, compare native source identity/admission, per-schema projection, settings/Remote APIs, roster composition and agent lifecycle with acceptance. Retire patch hunks when upstream owns their effects; retain attributable ownership for required Host changes. Update the supported revision, patch and lifecycle verification together. Do not bypass the revision guard or reverse historical hunks against drifted upstream code. Review copied Standard capabilities explicitly without introducing preset inheritance. A partial removal requires ownership investigation and profile reconciliation before activation.
+For a newer Harness, compare native source identity/admission, per-schema projection, settings/Remote APIs, roster composition and agent lifecycle with acceptance. Synthesize a new target-specific adapter from this STATE and the selected Host rather than patching the alpha.2 implementation forward. Retire patch hunks when upstream owns their effects; retain attributable ownership for required Host changes. Update the supported revision, patch and lifecycle verification together before using the lifecycle commands. Do not bypass the old revision guard or reverse historical hunks against drifted upstream code. Review copied Standard capabilities explicitly without introducing preset inheritance. A partial removal requires ownership investigation and profile reconciliation before activation.
 
 ## Constraints and permissions
 
