@@ -76,7 +76,7 @@
   "bugs": {
     "url": "https://github.com/sch246/dsh-warm-minimal/issues"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": "^22.19.0 || >=24.0.0"
   },

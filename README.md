@@ -2,7 +2,7 @@
 
 [![DSH Plugin](https://img.shields.io/badge/DSH-Plugin-4c7dff)](https://github.com/deepseek-ai/deepseek-harness)
 [![GitHub release](https://img.shields.io/github/v/release/sch246/dsh-warm-minimal)](https://github.com/sch246/dsh-warm-minimal/releases)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 **温暖极简模式（warm-minimal）** 是 DeepSeek Harness 的实验性 agent preset。它保留 deepseek-v4-pro 敏感的极简初始界面，并在之后把主代理收窄为协调者，把更宽泛的发现与执行能力交给子代理。
 
@@ -84,4 +84,4 @@ node scripts/workspace.mjs remove --remove
 
 ## License
 
-MIT。
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE）。

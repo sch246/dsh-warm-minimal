@@ -2,7 +2,7 @@
   "name": "dsh-warm-minimal-workspace",
   "private": true,
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "packageManager": "pnpm@10.17.1",
   "workspaces": [
     "packages/*"
